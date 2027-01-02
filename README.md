@@ -96,6 +96,11 @@ There are also some other important folders:
 - **common**: code that is shared between `app`, `client`, and `server`
 - **integration**: contains end-to-end tests for the client + server together (run with `run-integration-tests.bat`)
 
+## Roadmap
+
+The roadmap lives in GitHub issues. The [task index](https://github.com/abuzucom/ShieldBattery/issues/1) shows
+which tasks can start now.
+
 ## License
 
 ShieldBattery code is generally licensed under [MIT](LICENSE). Some assets and
